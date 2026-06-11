@@ -50,6 +50,7 @@ Responsive university website featuring Home, About, Courses, and Contact pages 
 ### 🔐 Role-Based Authentication System (RBAC)
 Secure authentication and authorization system with user registration, login, role-based access control, and encrypted password management.
 **Tech:** Java, Spring Boot, Spring Security, MySQL
+
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 
